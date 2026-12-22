@@ -2,6 +2,10 @@
 
 **EN** · [RU](README.ru.md)
 
+**LCD test profile**　4 × Cortex-A5 · 900 MHz CPU · PowerVR SGX540 · 360 MHz GPU · 256 MiB DDR3 · 480 × 320
+
+[Specifications and photos](docs/hardware.md) · [Hardware checks](docs/checks.md) · [Installation and recovery](https://github.com/listyque/OpenATM/blob/main/install/README.md)
+
 ![XGB35 handheld game console with a 3.5-inch display](https://imgaz3.staticbg.com/thumb/large/oaupload/banggood/images/7E/63/02f22f34-783a-42d9-942a-22dad2963375.jpg)
 
 XGB35 catalog photo from Banggood. [Product listing and photo credit](https://www.lowcychin.pl/retrokonsola-xgb35/)
@@ -18,6 +22,10 @@ The **XGB35** is a handheld game console based on the Actions Semiconductor **AT
 | [SuperX CFW port](docs/superx-port.md) | Compatibility findings and required changes for XGB35 |
 | [Firmware status](docs/firmware.md) | XGB35 CFW, multiboot and SuperX status |
 | [Ports and upstream credits](ports/README.md) | Application, game and frontend ports for XGB35 |
+
+| Board and battery | DDR3 marking |
+| --- | --- |
+| [![XGB35](photos/board-back.png)](photos/board-back.png) | [![SK hynix](photos/ddr-marking.png)](photos/ddr-marking.png) |
 
 ## SuperX CFW for Powkiddy
 

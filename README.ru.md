@@ -2,6 +2,10 @@
 
 [EN](README.md) · **RU**
 
+**Профиль теста LCD**　4 × Cortex-A5 · 900 МГц CPU · PowerVR SGX540 · 360 МГц GPU · 256 МиБ DDR3 · 480 × 320
+
+[Характеристики и фотографии](docs/hardware.ru.md) · [Проверки на железе](docs/checks.md) · [Установка и восстановление](https://github.com/listyque/OpenATM/blob/main/install/README.ru.md)
+
 ![Портативная игровая консоль XGB35 с экраном 3,5 дюйма](https://imgaz3.staticbg.com/thumb/large/oaupload/banggood/images/7E/63/02f22f34-783a-42d9-942a-22dad2963375.jpg)
 
 Каталожное фото XGB35 от Banggood. [Страница с фото и описанием модели](https://www.lowcychin.pl/retrokonsola-xgb35/)
@@ -18,6 +22,10 @@
 | [Порт SuperX CFW](docs/superx-port.ru.md) | Совместимость и изменения, необходимые для запуска на XGB35 |
 | [Статус прошивок](docs/firmware.ru.md) | Собственная CFW XGB35, мультибут и SuperX |
 | [Порты и авторы](ports/README.md) | Приложения, игры и оболочки для XGB35 |
+
+| Плата и аккумулятор | Маркировка DDR3 |
+| --- | --- |
+| [![XGB35](photos/board-back.png)](photos/board-back.png) | [![SK hynix](photos/ddr-marking.png)](photos/ddr-marking.png) |
 
 ## SuperX CFW от Powkiddy
 
