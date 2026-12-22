@@ -1,5 +1,7 @@
 # XGB35 (ATM7051H) · Штатная прошивка, CFW и мультибут
 
+**[OpenATM SD · Preview 1 — установка и возврат на сток](https://github.com/listyque/OpenATM/blob/main/install/README.ru.md#sd-preview)** · Только QEMU, 256 МиБ
+
 [EN](README.md) · **RU**
 
 **Профиль теста LCD**　4 × Cortex-A5 · 900 МГц CPU · PowerVR SGX540 · 360 МГц GPU · 256 МиБ DDR3 · 480 × 320

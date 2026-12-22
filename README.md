@@ -1,5 +1,7 @@
 # XGB35 (ATM7051H) · Stock Firmware, CFW and Multiboot
 
+**[OpenATM SD · Preview 1 — install and restore](https://github.com/listyque/OpenATM/blob/main/install/README.md#sd-preview)** · QEMU tested only, 256 MiB
+
 **EN** · [RU](README.ru.md)
 
 **LCD test profile**　4 × Cortex-A5 · 900 MHz CPU · PowerVR SGX540 · 360 MHz GPU · 256 MiB DDR3 · 480 × 320
